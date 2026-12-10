@@ -38,7 +38,7 @@
     "entitySuffix": "",
     "jhiPrefix": "jhi",
     "jhipsterVersion": "7.7.0",
-    "jwtSecretKey": "ZjZkMjY4ZjI0OGE3MTZjZjg5MjMzOTM2MjM0MWFiMWE1ZmFiOWY2MWU2NDViZDkyOTQ1MzY1MjNmYTc0YmQ3YmVmOTU1M2RlMWRkNDFjZjM0MjVmOTFjY2M4NmRkN2FkMTFjN2NjM2I0NjQ3OWQ5NjNjNzM5Y2RmNTczNjlkN2E=",
+    "jwtSecretKey": "CHANGE_ME",
     "languages": ["en", "fr"],
     "lastLiquibaseTimestamp": 1658998248000,
     "messageBroker": false,
